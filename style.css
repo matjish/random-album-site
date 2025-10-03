@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    
+    font-family: "Roboto", sans-serif;
+    background: rgba(0, 0, 0, 0.938);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    width: 100%;
+    position: relative;
+}
+.album-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin-bottom: 2rem;
+}
+
+.album-title {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.album-cover {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.album-cover img {
+    position: absolute;
+    max-width: 500px;  
+    border-radius: 5px;
+    box-shadow: 0 3px 20px rgba(255, 255, 255, 0.8);
+}
+#tlHeader {
+    text-align: center;
+}
+
+.tracklist {
+    position: absolute;
+    top: 50%;
+    left: 80%;
+    text-align: left;
+}
+
+.tracklist ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+}
+
+.tracklist li {
+    padding: 10px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    
+}
+
+
+.buttons {
+    display: flex;
+    position: absolute;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 520px;
+    margin-bottom: 0;
+}
+
+button {
+    background: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(175, 175, 175, 0.3);
+}
+
+button:hover {
+    background: #cfcfcf;
+}
+
+
+
+button:active {
+    transition: all 0.1s ease;
+    background: rgb(0, 0, 0);
+    box-shadow: 0 0px 2px rgba(255, 255, 255, 0.685);
+    color: rgb(255, 255, 255);
+}
+
+
+.info-box {
+    position: absolute;
+    bottom: -700px; 
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 400px;
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    background: rgba(0,0,0,0.7);
+    border-radius: 12px;
+    opacity: 0;     
+    transition: opacity 0.2s ease;
+}
+
+.info-box.show {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+@media (max-width: 700px) {
+  .album-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .tracklist {
+    text-align: center;
+  }
+}
+
+
+.metal-mania-regular {
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
