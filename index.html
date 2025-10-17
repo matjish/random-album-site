@@ -18,7 +18,22 @@
         
         <div class="buttons">
 
-            <button id="playBtn">LISTEN</button>
+              <button id="playBtn">LISTEN</button>
+
+              <div id="spotify-modal" class="modal">
+                <div class="modal-content">
+                  <button class="close-btn" id="spotifyCloseBtn" aria-label="Close player">&times;</button>
+                  <iframe
+                    style="border-radius:12px"
+                    src="https://open.spotify.com/embed/track/5uz5v1hRZLjNGatcPtOWUv?utm_source=generator&theme=0"
+                    width="100%"
+                    height="352"
+                    frameborder="0"
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy">
+                  </iframe>
+                </div>
+              </div>
             <button id="infoBtn">INFO</button>
             <button onclick="randomAlbum()" id="randomAlbumBtn">
                 <span class="material-symbols-outlined">shuffle</span>
@@ -48,6 +63,9 @@
       Rebel is EsDeeKid's debut album, released in 2025 following the great success in singles “LV Sandals” and “Phantom,” which feature on the album. All songs in the album are produced by his most prominent collaborator, wraith9, as well as features from other frequent collaborators Rico Ace, Fimiguerrero and fakemink.
     </div>
   </div>
+
+
+
 
   <script src="script.js"></script>
 </body>
