@@ -1,8 +1,5 @@
 
 
-
-
-
 const infoBtn = document.getElementById("infoBtn");
 const infoBox = document.getElementById("infoBox");
 
